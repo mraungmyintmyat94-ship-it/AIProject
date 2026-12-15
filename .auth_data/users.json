@@ -1,0 +1,8 @@
+{
+  "admin": {
+    "salt": "1a48eb5d95b07c7205c103c2af800840",
+    "pw_hash": "a972eea135d1d464b31469f5ea7cc69aa8405c9cf69107a233c3d064b85ecadd",
+    "face_file": ".auth_data\\faces\\admin_deepface.npy",
+    "face_backend": "deepface"
+  }
+}
