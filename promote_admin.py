@@ -5,7 +5,7 @@ This does not create a new account and does not reset the database.
 """
 import getpass
 import sqlite3
-from auth import DB_PATH, _connect, _verify_password
+from auth_V1Error import DB_PATH, _connect, _verify_password
 
 def main():
     with _connect() as conn:

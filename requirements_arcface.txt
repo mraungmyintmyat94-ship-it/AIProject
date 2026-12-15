@@ -1,7 +1,14 @@
-# Recommended: 64-bit Python 3.11 on Windows
-numpy==1.26.4
-opencv-contrib-python==4.10.0.84
-insightface==0.7.3
-onnxruntime==1.20.1
-mediapipe==0.10.21
+# Existing project dependencies are still required.
+# Install these into the project's Python 3.13.2 virtual environment.
+numpy>=2.0
+opencv-contrib-python>=4.10
+onnxruntime>=1.20
+insightface==2.1
 ttkbootstrap>=1.10.1
+
+# Keep the existing desktop_app.py / train2m.py dependencies too:
+pandas
+matplotlib
+joblib
+scikit-learn
+xgboost

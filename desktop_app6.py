@@ -1534,7 +1534,7 @@ class AttritionDesktopApp:
 
 # if __name__ == "__main__":
 #     main()
-from auth import require_login
+from auth3 import require_login
 
 def main() -> None:
     app_window = ttk.Window(themename="cosmo")
