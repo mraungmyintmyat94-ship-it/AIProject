@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+joblib
+plotly
+scikit-learn
+xgboost
+opencv-python
+onnxruntime
+
+# IMPORTANT:
+# Keep the same InsightFace build already used successfully by auth.py.
+# It must support FaceAnalysis(addons=["liveness"], liveness_mode="normal").
+# Do not blindly replace it with the standard PyPI build, which may not
+# provide the same RGB Liveness API.
